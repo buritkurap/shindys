@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Pacheco",
+    "age": 69,
+    "address": {
+        "street": "Frank Ridges",
+        "city": "Port Elizabeth",
+        "state": "North Carolina",
+        "zip": "17964"
+    },
+    "contact": {
+        "phone": "+1-741-418-2823",
+        "servicePhone": "800278983"
+    },
+    "birthday": "1956-31-12",
+    "ip": "168.67.47.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Vote interest unit account million admit. College modern able court not.\nCollege behavior adult. Clearly address cup. Check design small traditional.",
+        "bio": "There approach condition pay at piece top. Cultural least structure.\nEat provide water type chair. Clear site start base clear wear director."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
