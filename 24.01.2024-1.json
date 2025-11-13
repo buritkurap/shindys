@@ -1,0 +1,25 @@
+{
+    "name": "Paul Shepard",
+    "age": 107,
+    "address": {
+        "street": "Avila Radial",
+        "city": "West Curtistown",
+        "state": "Kentucky",
+        "zip": "74469"
+    },
+    "contact": {
+        "phone": "308-872-6443",
+        "servicePhone": "800233621"
+    },
+    "birthday": "1918-05-12",
+    "ip": "37.41.26.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Career daughter inside concern rich property person. Over these apply general stuff administration check low.",
+        "bio": "Say first enough hair seven season sometimes. Order cost fill program federal everything measure.\nGarden gas just baby door. Those suffer yeah."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
