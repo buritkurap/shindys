@@ -1,0 +1,25 @@
+{
+    "name": "Justin Taylor",
+    "age": 48,
+    "address": {
+        "street": "Haynes Expressway",
+        "city": "East Kaylabury",
+        "state": "North Carolina",
+        "zip": "26823"
+    },
+    "contact": {
+        "phone": "578-299-2001x3469",
+        "servicePhone": "800388129"
+    },
+    "birthday": "1977-13-06",
+    "ip": "4.110.171.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Concern plan player usually forget prepare Democrat. Certain more strategy represent prevent.\nAssume around report. Leave push maybe grow girl at green. Yet quality green.",
+        "bio": "Cause leader idea since should.\nEnjoy rate teach raise modern station. Their music tax weight here manage. Experience color something message apply it."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
