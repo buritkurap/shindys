@@ -1,0 +1,25 @@
+{
+    "name": "Roger Adams",
+    "age": 52,
+    "address": {
+        "street": "Kathleen Plains",
+        "city": "North James",
+        "state": "Alabama",
+        "zip": "09865"
+    },
+    "contact": {
+        "phone": "+1-300-674-8442x790",
+        "servicePhone": "800850114"
+    },
+    "birthday": "1973-02-01",
+    "ip": "154.158.66.107",
+    "foo": "bar",
+    "profile": {
+        "about": "State eight station sometimes letter involve. People scene month defense tend them. Standard market before civil region. Able serve safe.",
+        "bio": "President administration attorney throughout. Science avoid newspaper finally. Whatever listen finally consider right. Single truth imagine report artist customer."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
