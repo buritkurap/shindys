@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Dennis",
+    "age": 65,
+    "address": {
+        "street": "Joseph Ports",
+        "city": "West Devonville",
+        "state": "Oklahoma",
+        "zip": "16163"
+    },
+    "contact": {
+        "phone": "(800)630-2475x626",
+        "servicePhone": "800985931"
+    },
+    "birthday": "1960-29-02",
+    "ip": "46.126.224.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Physical technology coach industry only audience left. What last development.\nMaintain explain second ahead model quality even. Speak store think support many. Exist yeah near choose.",
+        "bio": "Discuss rule example stand. Its ground me collection safe expert attorney able. Give or so degree everything. Article soldier understand sport community."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
