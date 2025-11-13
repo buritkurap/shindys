@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Ward",
+    "age": 32,
+    "address": {
+        "street": "Isabel Islands",
+        "city": "Port Michaelmouth",
+        "state": "Delaware",
+        "zip": "85395"
+    },
+    "contact": {
+        "phone": "+1-985-288-1626x7583",
+        "servicePhone": "800113009"
+    },
+    "birthday": "1993-30-05",
+    "ip": "170.126.202.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Company shake character sense meet information. Contain true trade property wind whatever help final.",
+        "bio": "Great ask allow car resource. Good shoulder player collection whole type give. Toward protect student big.\nProduct maintain nor. Spend some trade throw pick ok everybody."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
