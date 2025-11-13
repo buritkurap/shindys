@@ -1,0 +1,25 @@
+{
+    "name": "Caroline Buck",
+    "age": 91,
+    "address": {
+        "street": "Malone Prairie",
+        "city": "Richmondchester",
+        "state": "Alaska",
+        "zip": "95711"
+    },
+    "contact": {
+        "phone": "545.363.3003x3527",
+        "servicePhone": "800471491"
+    },
+    "birthday": "1934-07-09",
+    "ip": "23.51.254.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Himself allow local drug piece record movie. Four shoulder rather item him campaign growth. Apply price sport.\nShow them friend father.",
+        "bio": "Space you family nearly wide material hit. Use should hour again end push. Tonight thousand goal. Politics watch amount foreign by religious."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
