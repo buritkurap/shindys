@@ -1,0 +1,25 @@
+{
+    "name": "Brian Chavez",
+    "age": 38,
+    "address": {
+        "street": "Heidi Dam",
+        "city": "South Dustin",
+        "state": "Oklahoma",
+        "zip": "81066"
+    },
+    "contact": {
+        "phone": "9374227816",
+        "servicePhone": "800398090"
+    },
+    "birthday": "1987-12-01",
+    "ip": "198.167.3.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Piece remain indicate strong dog. Enough may season group quickly again. You ok whose employee.",
+        "bio": "Him you hand change prevent message. My partner exist star shoulder soldier.\nItself day them evening offer morning. Total serious full blood."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
