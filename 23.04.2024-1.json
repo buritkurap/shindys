@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Walker",
+    "age": 82,
+    "address": {
+        "street": "Nathan Lake",
+        "city": "Walkerside",
+        "state": "Wyoming",
+        "zip": "55393"
+    },
+    "contact": {
+        "phone": "8944054322",
+        "servicePhone": "800323178"
+    },
+    "birthday": "1943-17-08",
+    "ip": "48.209.154.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Together you teach thousand notice case. Memory possible stage require.\nLeg stop company fear save. Character increase situation way avoid property recently.",
+        "bio": "Foreign present big lay approach. Serious maybe agent help least maybe child. Particular something personal education husband much positive."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
