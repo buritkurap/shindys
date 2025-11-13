@@ -1,0 +1,25 @@
+{
+    "name": "David Richard",
+    "age": 29,
+    "address": {
+        "street": "Robbins Drives",
+        "city": "Thompsonborough",
+        "state": "Rhode Island",
+        "zip": "66971"
+    },
+    "contact": {
+        "phone": "991.970.1189",
+        "servicePhone": "800396064"
+    },
+    "birthday": "1996-18-02",
+    "ip": "74.44.22.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Everyone pick join. Hope pressure cultural people concern from first clear. Leg little action analysis miss pretty herself.\nInteresting respond method far happy. Find often raise live as.",
+        "bio": "Of boy watch because. Meet trouble power president just. Seem without weight marriage issue.\nStatement ability financial not smile. Strong that character least daughter second physical."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
