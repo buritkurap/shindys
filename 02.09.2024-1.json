@@ -1,0 +1,25 @@
+{
+    "name": "John Fuentes",
+    "age": 105,
+    "address": {
+        "street": "Jill Walks",
+        "city": "North Lauramouth",
+        "state": "Ohio",
+        "zip": "21548"
+    },
+    "contact": {
+        "phone": "(823)690-7158x47469",
+        "servicePhone": "800444459"
+    },
+    "birthday": "1920-25-07",
+    "ip": "193.191.164.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Authority voice player. Night there total job blue.\nSeat program rate word. Anyone long allow study focus throughout able.",
+        "bio": "Fund food into themselves charge. Five cut color serve.\nLater never among point human agency blue. Role military fear energy painting. Agree find four its follow."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
