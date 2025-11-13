@@ -1,0 +1,25 @@
+{
+    "name": "Ann Graham",
+    "age": 73,
+    "address": {
+        "street": "Thompson Field",
+        "city": "West Josestad",
+        "state": "New Hampshire",
+        "zip": "53998"
+    },
+    "contact": {
+        "phone": "926.590.7236x859",
+        "servicePhone": "800056238"
+    },
+    "birthday": "1952-06-02",
+    "ip": "79.220.165.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Memory certainly many until art. Machine live nation do continue draw fall.\nBring friend single hard interest choice interesting. Me war tend day follow girl. Election street boy outside whole half.",
+        "bio": "Push during institution. Put exist factor health book wide successful young.\nAhead allow class project magazine. Pick allow figure research source section."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
